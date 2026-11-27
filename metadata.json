@@ -1,0 +1,6 @@
+{
+  "name": "CELESTA BD — Luxury Women's Fashion",
+  "description": "CELESTA BD is a luxury women's fashion house in Bangladesh offering timeless traditional wear, Pakistani luxury ensembles, and curated seasonal collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
